@@ -1,0 +1,11 @@
+{
+  "_id": "ca-17",
+  "fullName": "Aigerim Sapar",
+  "email": "aigerim.sapar@example.org",
+  "city": "Astana",
+  "skills": [
+    "SQL",
+    "Python",
+    "Power BI"
+  ]
+}

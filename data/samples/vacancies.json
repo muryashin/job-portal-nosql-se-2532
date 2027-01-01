@@ -1,0 +1,20 @@
+{
+  "_id": "va-81",
+  "company": {
+    "id": "co-42",
+    "name": "Saryarka Labs"
+  },
+  "title": "Junior Data Analyst",
+  "city": "Astana",
+  "status": "open",
+  "postedAt": {
+    "$date": "2026-12-02T08:00:00Z"
+  },
+  "salaryKZT": 450000,
+  "description": "Build weekly sales reports and check data quality.",
+  "skills": [
+    "SQL",
+    "Power BI"
+  ],
+  "applicationCount": 1
+}

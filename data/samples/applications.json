@@ -1,0 +1,19 @@
+{
+  "_id": "ap-94",
+  "vacancyId": "va-81",
+  "candidateId": "ca-17",
+  "appliedAt": {
+    "$date": "2026-12-05T09:15:00Z"
+  },
+  "status": "interview",
+  "interviews": [
+    {
+      "round": 1,
+      "startsAt": {
+        "$date": "2026-12-10T10:00:00Z"
+      },
+      "mode": "video",
+      "state": "scheduled"
+    }
+  ]
+}
