@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="Sequence" id="Sequence">
+    <mxGraphModel dx="900" dy="478" grid="0" page="1" pageScale="1" pageWidth="900" pageHeight="478" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" value="" vertex="1" style="rounded=0;html=0;strokeColor=#111111;strokeWidth=1.6;fillColor=#ffffff;">
+          <mxGeometry x="5.0" y="4" width="188" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" value="Candidate" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=22;fontStyle=1;whiteSpace=nowrap;">
+          <mxGeometry x="50.17" y="21.04" width="97.67" height="29.92" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" edge="1" value="" style="edgeStyle=none;curved=0;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.4;endArrow=none;startArrow=none;endSize=9;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="99" y="68" as="sourcePoint" />
+            <mxPoint x="99" y="473" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5" parent="1" value="" vertex="1" style="rounded=0;html=0;strokeColor=#111111;strokeWidth=1.6;fillColor=#ffffff;">
+          <mxGeometry x="302.5" y="4" width="185" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" value="Job Portal" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=22;fontStyle=1;whiteSpace=nowrap;">
+          <mxGeometry x="347.17" y="21.04" width="95.67" height="29.92" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" edge="1" value="" style="edgeStyle=none;curved=0;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.4;endArrow=none;startArrow=none;endSize=9;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="395" y="68" as="sourcePoint" />
+            <mxPoint x="395" y="473" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8" parent="1" value="" vertex="1" style="rounded=0;html=0;strokeColor=#111111;strokeWidth=1.6;fillColor=#ffffff;">
+          <mxGeometry x="669.5" y="4" width="225" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" value="MongoDB" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=22;fontStyle=1;whiteSpace=nowrap;">
+          <mxGeometry x="734.0" y="8.04" width="96.0" height="29.92" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" value="vacancies" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="740.5" y="35.4" width="83.0" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" edge="1" value="" style="edgeStyle=none;curved=0;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.4;endArrow=none;startArrow=none;endSize=9;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="782" y="68" as="sourcePoint" />
+            <mxPoint x="782" y="473" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="12" parent="1" value="" vertex="1" style="rounded=0;html=0;strokeColor=#111111;strokeWidth=1.5;fillColor=#ffffff;">
+          <mxGeometry x="389" y="159" width="12" height="276" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" value="" vertex="1" style="rounded=0;html=0;strokeColor=#111111;strokeWidth=1.5;fillColor=#ffffff;">
+          <mxGeometry x="776" y="293" width="12" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" value="1. Search in Astana" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="163.83" y="74.4" width="160.33" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" value="300,000 &lt; pay ≤ 600,000 KZT" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="125.5" y="99.4" width="237.0" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" value="SQL or Python" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="183.5" y="124.4" width="121.0" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="1" edge="1" value="" style="edgeStyle=none;curved=0;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.65;endArrow=block;startArrow=none;endSize=9;dashed=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="99" y="159" as="sourcePoint" />
+            <mxPoint x="389" y="159" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="18" parent="1" value="2. find() with the chosen filters" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="460.67" y="183.4" width="255.67" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="19" parent="1" value="and status = open" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="513.0" y="208.4" width="151.0" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="1" value="Sort by postedAt, then _id (both ↓)" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="439.5" y="233.4" width="298.0" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="1" value="Limit to 3 vacancies" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="506.17" y="258.4" width="164.67" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="1" edge="1" value="" style="edgeStyle=none;curved=0;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.65;endArrow=block;startArrow=none;endSize=9;dashed=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="401" y="293" as="sourcePoint" />
+            <mxPoint x="776" y="293" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="23" parent="1" value="3. Return _id, title, company.name" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="444.0" y="303.4" width="289.0" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="24" parent="1" value="and salaryKZT for each match" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="465.83" y="328.4" width="245.33" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="25" parent="1" edge="1" value="" style="edgeStyle=none;curved=0;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.65;endArrow=open;startArrow=none;endSize=9;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="776" y="363" as="sourcePoint" />
+            <mxPoint x="401" y="363" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="26" parent="1" value="4. Show up to three jobs," vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="139.0" y="375.4" width="210.0" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="27" parent="1" value="newest first" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="193.5" y="400.4" width="101.0" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="28" parent="1" edge="1" value="" style="edgeStyle=none;curved=0;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.65;endArrow=open;startArrow=none;endSize=9;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="389" y="435" as="sourcePoint" />
+            <mxPoint x="99" y="435" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

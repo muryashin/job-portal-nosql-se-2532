@@ -1,0 +1,164 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="Final CRD" id="Final_CRD">
+    <mxGraphModel dx="900" dy="493" grid="0" page="1" pageScale="1" pageWidth="900" pageHeight="493" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" value="" vertex="1" style="rounded=0;html=0;strokeColor=#111111;strokeWidth=1.6;fillColor=#ffffff;">
+          <mxGeometry x="4" y="4" width="376" height="111" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" value="companies" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=23;fontStyle=1;whiteSpace=nowrap;">
+          <mxGeometry x="137.83" y="8.36" width="108.33" height="31.28" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" edge="1" value="" style="edgeStyle=none;curved=0;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.3;endArrow=none;startArrow=none;endSize=9;dashed=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="4" y="44" as="sourcePoint" />
+            <mxPoint x="380" y="44" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5" parent="1" value="_id, name, city" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="18.0" y="52.4" width="125.0" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" value="website (optional)" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="18.0" y="81.4" width="154.0" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" value="" vertex="1" style="rounded=0;html=0;strokeColor=#111111;strokeWidth=1.6;fillColor=#ffffff;">
+          <mxGeometry x="520" y="4" width="376" height="111" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" value="candidates" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=23;fontStyle=1;whiteSpace=nowrap;">
+          <mxGeometry x="653.5" y="8.36" width="109.0" height="31.28" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" edge="1" value="" style="edgeStyle=none;curved=0;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.3;endArrow=none;startArrow=none;endSize=9;dashed=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="44" as="sourcePoint" />
+            <mxPoint x="896" y="44" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" parent="1" value="_id, fullName, email, city" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="534.0" y="52.4" width="208.0" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" value="skills[] (0 to 30 strings)" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="534.0" y="81.4" width="187.0" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" edge="1" value="" style="edgeStyle=none;curved=0;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.65;endArrow=open;startArrow=none;endSize=9;dashed=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="191" y="206" as="sourcePoint" />
+            <mxPoint x="191" y="116" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="13" parent="1" value="1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=19;fontStyle=1;whiteSpace=nowrap;">
+          <mxGeometry x="159.67" y="120.08" width="14.67" height="25.84" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" value="0..N" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=19;fontStyle=1;whiteSpace=nowrap;">
+          <mxGeometry x="137.33" y="173.08" width="37.33" height="25.84" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" value="company.id" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="208.0" y="146.4" width="100.33" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" edge="1" value="" style="edgeStyle=none;curved=0;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.65;endArrow=open;startArrow=none;endSize=9;dashed=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="709" y="206" as="sourcePoint" />
+            <mxPoint x="709" y="116" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="17" parent="1" value="1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=19;fontStyle=1;whiteSpace=nowrap;">
+          <mxGeometry x="677.67" y="120.08" width="14.67" height="25.84" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="1" value="0..N" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=19;fontStyle=1;whiteSpace=nowrap;">
+          <mxGeometry x="655.33" y="173.08" width="37.33" height="25.84" as="geometry" />
+        </mxCell>
+        <mxCell id="19" parent="1" value="candidateId" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="726.0" y="146.4" width="101.67" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="1" value="" vertex="1" style="rounded=0;html=0;strokeColor=#111111;strokeWidth=1.6;fillColor=#ffffff;">
+          <mxGeometry x="4" y="206" width="376" height="283" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="1" value="vacancies" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=23;fontStyle=1;whiteSpace=nowrap;">
+          <mxGeometry x="143.5" y="210.36" width="97.0" height="31.28" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="1" edge="1" value="" style="edgeStyle=none;curved=0;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.3;endArrow=none;startArrow=none;endSize=9;dashed=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="4" y="246" as="sourcePoint" />
+            <mxPoint x="380" y="246" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="23" parent="1" value="_id, title, city, status, postedAt" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="18.0" y="254.4" width="254.33" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="24" parent="1" value="salaryKZT (optional), description" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="18.0" y="283.4" width="268.33" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="25" parent="1" value="skills[] (0 to 20 strings)" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="18.0" y="312.4" width="187.0" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="26" parent="1" value="applicationCount (stored total)" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="18.0" y="341.4" width="257.67" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="27" parent="1" value="company (one object)" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=1;whiteSpace=nowrap;">
+          <mxGeometry x="18.0" y="370.4" width="186.0" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="28" parent="1" value="id refers to companies._id" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="37.0" y="399.4" width="218.0" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="29" parent="1" value="name is a copy" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="37.0" y="428.4" width="126.0" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="30" parent="1" value="Refresh the copy on rename" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="37.0" y="457.4" width="236.67" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="31" parent="1" value="" vertex="1" style="rounded=0;html=0;strokeColor=#111111;strokeWidth=1.6;fillColor=#ffffff;">
+          <mxGeometry x="520" y="206" width="376" height="283" as="geometry" />
+        </mxCell>
+        <mxCell id="32" parent="1" value="applications" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=23;fontStyle=1;whiteSpace=nowrap;">
+          <mxGeometry x="647.5" y="210.36" width="121.0" height="31.28" as="geometry" />
+        </mxCell>
+        <mxCell id="33" parent="1" edge="1" value="" style="edgeStyle=none;curved=0;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.3;endArrow=none;startArrow=none;endSize=9;dashed=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="246" as="sourcePoint" />
+            <mxPoint x="896" y="246" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="34" parent="1" value="_id, appliedAt, status" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="534.0" y="254.4" width="178.33" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="35" parent="1" value="candidateId refers to candidates._id" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="534.0" y="283.4" width="299.67" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="36" parent="1" value="vacancyId refers to vacancies._id" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="534.0" y="312.4" width="272.67" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="37" parent="1" value="interviews[] (0 to 5 objects)" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=1;whiteSpace=nowrap;">
+          <mxGeometry x="534.0" y="341.4" width="233.33" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="38" parent="1" value="round, startsAt" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="553.0" y="370.4" width="128.0" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="39" parent="1" value="mode, state" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="553.0" y="399.4" width="102.67" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="40" parent="1" value="Unique index" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=1;whiteSpace=nowrap;">
+          <mxGeometry x="534.0" y="428.4" width="115.33" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="41" parent="1" value="vacancyId + candidateId" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="553.0" y="457.4" width="201.33" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="42" parent="1" edge="1" value="" style="edgeStyle=none;curved=0;rounded=0;html=0;strokeColor=#111111;strokeWidth=1.65;endArrow=open;startArrow=none;endSize=9;dashed=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="321" as="sourcePoint" />
+            <mxPoint x="380" y="321" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="43" parent="1" value="vacancyId" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=20;fontStyle=0;whiteSpace=nowrap;">
+          <mxGeometry x="407.33" y="282.4" width="85.33" height="27.2" as="geometry" />
+        </mxCell>
+        <mxCell id="44" parent="1" value="1" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=19;fontStyle=1;whiteSpace=nowrap;">
+          <mxGeometry x="392.67" y="328.08" width="14.67" height="25.84" as="geometry" />
+        </mxCell>
+        <mxCell id="45" parent="1" value="0..N" vertex="1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacing=0;fontFamily=Calibri;fontColor=#111111;fontSize=19;fontStyle=1;whiteSpace=nowrap;">
+          <mxGeometry x="472.33" y="328.08" width="37.33" height="25.84" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

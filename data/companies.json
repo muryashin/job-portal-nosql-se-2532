@@ -1,0 +1,362 @@
+[
+  {
+    "_id": "co-1",
+    "name": "Arka Systems",
+    "city": "Almaty",
+    "website": "https://arka-systems.example"
+  },
+  {
+    "_id": "co-2",
+    "name": "Alatau Systems",
+    "city": "Aktobe",
+    "website": "https://alatau-systems.example"
+  },
+  {
+    "_id": "co-3",
+    "name": "Samal Systems",
+    "city": "Shymkent",
+    "website": "https://samal-systems.example"
+  },
+  {
+    "_id": "co-4",
+    "name": "Orda Systems",
+    "city": "Aktobe",
+    "website": "https://orda-systems.example"
+  },
+  {
+    "_id": "co-5",
+    "name": "Tumar Systems",
+    "city": "Aktobe",
+    "website": "https://tumar-systems.example"
+  },
+  {
+    "_id": "co-6",
+    "name": "Zhetisu Systems",
+    "city": "Almaty",
+    "website": "https://zhetisu-systems.example"
+  },
+  {
+    "_id": "co-7",
+    "name": "Altai Systems",
+    "city": "Almaty",
+    "website": "https://altai-systems.example"
+  },
+  {
+    "_id": "co-8",
+    "name": "Aspan Systems",
+    "city": "Shymkent",
+    "website": "https://aspan-systems.example"
+  },
+  {
+    "_id": "co-9",
+    "name": "Tarlan Systems",
+    "city": "Aktobe",
+    "website": "https://tarlan-systems.example"
+  },
+  {
+    "_id": "co-10",
+    "name": "Baiterek Systems",
+    "city": "Shymkent",
+    "website": "https://baiterek-systems.example"
+  },
+  {
+    "_id": "co-11",
+    "name": "Arka Logistics",
+    "city": "Astana",
+    "website": "https://arka-logistics.example"
+  },
+  {
+    "_id": "co-12",
+    "name": "Alatau Logistics",
+    "city": "Astana",
+    "website": "https://alatau-logistics.example"
+  },
+  {
+    "_id": "co-13",
+    "name": "Samal Logistics",
+    "city": "Aktobe",
+    "website": "https://samal-logistics.example"
+  },
+  {
+    "_id": "co-14",
+    "name": "Orda Logistics",
+    "city": "Shymkent",
+    "website": "https://orda-logistics.example"
+  },
+  {
+    "_id": "co-15",
+    "name": "Tumar Logistics",
+    "city": "Almaty",
+    "website": "https://tumar-logistics.example"
+  },
+  {
+    "_id": "co-16",
+    "name": "Zhetisu Logistics",
+    "city": "Karaganda",
+    "website": "https://zhetisu-logistics.example"
+  },
+  {
+    "_id": "co-17",
+    "name": "Altai Logistics",
+    "city": "Shymkent",
+    "website": "https://altai-logistics.example"
+  },
+  {
+    "_id": "co-18",
+    "name": "Aspan Logistics",
+    "city": "Aktobe",
+    "website": "https://aspan-logistics.example"
+  },
+  {
+    "_id": "co-19",
+    "name": "Tarlan Logistics",
+    "city": "Astana",
+    "website": "https://tarlan-logistics.example"
+  },
+  {
+    "_id": "co-20",
+    "name": "Baiterek Logistics",
+    "city": "Astana",
+    "website": "https://baiterek-logistics.example"
+  },
+  {
+    "_id": "co-21",
+    "name": "Arka Studio",
+    "city": "Almaty",
+    "website": "https://arka-studio.example"
+  },
+  {
+    "_id": "co-22",
+    "name": "Alatau Studio",
+    "city": "Almaty",
+    "website": "https://alatau-studio.example"
+  },
+  {
+    "_id": "co-23",
+    "name": "Samal Studio",
+    "city": "Astana",
+    "website": "https://samal-studio.example"
+  },
+  {
+    "_id": "co-24",
+    "name": "Orda Studio",
+    "city": "Astana",
+    "website": "https://orda-studio.example"
+  },
+  {
+    "_id": "co-25",
+    "name": "Tumar Studio",
+    "city": "Shymkent",
+    "website": "https://tumar-studio.example"
+  },
+  {
+    "_id": "co-26",
+    "name": "Zhetisu Studio",
+    "city": "Aktobe",
+    "website": "https://zhetisu-studio.example"
+  },
+  {
+    "_id": "co-27",
+    "name": "Altai Studio",
+    "city": "Karaganda",
+    "website": "https://altai-studio.example"
+  },
+  {
+    "_id": "co-28",
+    "name": "Aspan Studio",
+    "city": "Karaganda",
+    "website": "https://aspan-studio.example"
+  },
+  {
+    "_id": "co-29",
+    "name": "Tarlan Studio",
+    "city": "Astana",
+    "website": "https://tarlan-studio.example"
+  },
+  {
+    "_id": "co-30",
+    "name": "Baiterek Studio",
+    "city": "Shymkent",
+    "website": "https://baiterek-studio.example"
+  },
+  {
+    "_id": "co-31",
+    "name": "Arka Retail",
+    "city": "Almaty",
+    "website": "https://arka-retail.example"
+  },
+  {
+    "_id": "co-32",
+    "name": "Alatau Retail",
+    "city": "Almaty",
+    "website": "https://alatau-retail.example"
+  },
+  {
+    "_id": "co-33",
+    "name": "Samal Retail",
+    "city": "Karaganda",
+    "website": "https://samal-retail.example"
+  },
+  {
+    "_id": "co-34",
+    "name": "Orda Retail",
+    "city": "Karaganda",
+    "website": "https://orda-retail.example"
+  },
+  {
+    "_id": "co-35",
+    "name": "Tumar Retail",
+    "city": "Shymkent",
+    "website": "https://tumar-retail.example"
+  },
+  {
+    "_id": "co-36",
+    "name": "Zhetisu Retail",
+    "city": "Karaganda",
+    "website": "https://zhetisu-retail.example"
+  },
+  {
+    "_id": "co-37",
+    "name": "Altai Retail",
+    "city": "Astana",
+    "website": "https://altai-retail.example"
+  },
+  {
+    "_id": "co-38",
+    "name": "Aspan Retail",
+    "city": "Shymkent",
+    "website": "https://aspan-retail.example"
+  },
+  {
+    "_id": "co-39",
+    "name": "Tarlan Retail",
+    "city": "Astana",
+    "website": "https://tarlan-retail.example"
+  },
+  {
+    "_id": "co-40",
+    "name": "Baiterek Retail",
+    "city": "Aktobe",
+    "website": "https://baiterek-retail.example"
+  },
+  {
+    "_id": "co-41",
+    "name": "Arka Finance",
+    "city": "Shymkent",
+    "website": "https://arka-finance.example"
+  },
+  {
+    "_id": "co-42",
+    "name": "Saryarka Labs",
+    "city": "Astana",
+    "website": "https://saryarka.example"
+  },
+  {
+    "_id": "co-43",
+    "name": "Samal Finance",
+    "city": "Astana",
+    "website": "https://samal-finance.example"
+  },
+  {
+    "_id": "co-44",
+    "name": "Orda Finance",
+    "city": "Astana",
+    "website": "https://orda-finance.example"
+  },
+  {
+    "_id": "co-45",
+    "name": "Tumar Finance",
+    "city": "Astana",
+    "website": "https://tumar-finance.example"
+  },
+  {
+    "_id": "co-46",
+    "name": "Zhetisu Finance",
+    "city": "Astana",
+    "website": "https://zhetisu-finance.example"
+  },
+  {
+    "_id": "co-47",
+    "name": "Altai Finance",
+    "city": "Shymkent",
+    "website": "https://altai-finance.example"
+  },
+  {
+    "_id": "co-48",
+    "name": "Aspan Finance",
+    "city": "Astana",
+    "website": "https://aspan-finance.example"
+  },
+  {
+    "_id": "co-49",
+    "name": "Tarlan Finance",
+    "city": "Aktobe",
+    "website": "https://tarlan-finance.example"
+  },
+  {
+    "_id": "co-50",
+    "name": "Baiterek Finance",
+    "city": "Almaty",
+    "website": "https://baiterek-finance.example"
+  },
+  {
+    "_id": "co-51",
+    "name": "Arka Software",
+    "city": "Almaty",
+    "website": "https://arka-software.example"
+  },
+  {
+    "_id": "co-52",
+    "name": "Alatau Software",
+    "city": "Almaty",
+    "website": "https://alatau-software.example"
+  },
+  {
+    "_id": "co-53",
+    "name": "Samal Software",
+    "city": "Shymkent",
+    "website": "https://samal-software.example"
+  },
+  {
+    "_id": "co-54",
+    "name": "Orda Software",
+    "city": "Aktobe",
+    "website": "https://orda-software.example"
+  },
+  {
+    "_id": "co-55",
+    "name": "Tumar Software",
+    "city": "Astana",
+    "website": "https://tumar-software.example"
+  },
+  {
+    "_id": "co-56",
+    "name": "Zhetisu Software",
+    "city": "Shymkent",
+    "website": "https://zhetisu-software.example"
+  },
+  {
+    "_id": "co-57",
+    "name": "Altai Software",
+    "city": "Astana",
+    "website": "https://altai-software.example"
+  },
+  {
+    "_id": "co-58",
+    "name": "Aspan Software",
+    "city": "Karaganda",
+    "website": "https://aspan-software.example"
+  },
+  {
+    "_id": "co-59",
+    "name": "Tarlan Software",
+    "city": "Almaty",
+    "website": "https://tarlan-software.example"
+  },
+  {
+    "_id": "co-60",
+    "name": "Baiterek Software",
+    "city": "Almaty",
+    "website": "https://baiterek-software.example"
+  }
+]

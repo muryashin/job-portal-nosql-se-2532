@@ -1,0 +1,7150 @@
+[
+  {
+    "_id": "va-1",
+    "company": {
+      "id": "co-1",
+      "name": "Arka Systems"
+    },
+    "title": "Python Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-16T08:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 168
+  },
+  {
+    "_id": "va-2",
+    "company": {
+      "id": "co-2",
+      "name": "Alatau Systems"
+    },
+    "title": "Design Intern",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-23T10:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 64
+  },
+  {
+    "_id": "va-3",
+    "company": {
+      "id": "co-3",
+      "name": "Samal Systems"
+    },
+    "title": "DevOps Engineer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-15T12:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 45
+  },
+  {
+    "_id": "va-4",
+    "company": {
+      "id": "co-4",
+      "name": "Orda Systems"
+    },
+    "title": "DevOps Engineer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-03T11:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 55
+  },
+  {
+    "_id": "va-5",
+    "company": {
+      "id": "co-5",
+      "name": "Tumar Systems"
+    },
+    "title": "Frontend Developer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-31T09:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 51
+  },
+  {
+    "_id": "va-6",
+    "company": {
+      "id": "co-6",
+      "name": "Zhetisu Systems"
+    },
+    "title": "Python Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-19T12:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 38
+  },
+  {
+    "_id": "va-7",
+    "company": {
+      "id": "co-7",
+      "name": "Altai Systems"
+    },
+    "title": "DevOps Engineer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-10T11:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 23
+  },
+  {
+    "_id": "va-8",
+    "company": {
+      "id": "co-8",
+      "name": "Aspan Systems"
+    },
+    "title": "Business Analyst",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-02T11:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 31
+  },
+  {
+    "_id": "va-9",
+    "company": {
+      "id": "co-9",
+      "name": "Tarlan Systems"
+    },
+    "title": "Backend Developer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-21T09:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 27
+  },
+  {
+    "_id": "va-10",
+    "company": {
+      "id": "co-10",
+      "name": "Baiterek Systems"
+    },
+    "title": "DevOps Engineer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-14T10:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 36
+  },
+  {
+    "_id": "va-11",
+    "company": {
+      "id": "co-11",
+      "name": "Arka Logistics"
+    },
+    "title": "QA Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-23T15:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 32
+  },
+  {
+    "_id": "va-12",
+    "company": {
+      "id": "co-12",
+      "name": "Alatau Logistics"
+    },
+    "title": "Frontend Developer",
+    "city": "Astana",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-18T14:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 35
+  },
+  {
+    "_id": "va-13",
+    "company": {
+      "id": "co-13",
+      "name": "Samal Logistics"
+    },
+    "title": "Design Intern",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-05T08:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 16
+  },
+  {
+    "_id": "va-14",
+    "company": {
+      "id": "co-14",
+      "name": "Orda Logistics"
+    },
+    "title": "DevOps Engineer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-21T13:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 31
+  },
+  {
+    "_id": "va-15",
+    "company": {
+      "id": "co-15",
+      "name": "Tumar Logistics"
+    },
+    "title": "Design Intern",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-08T14:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 22
+  },
+  {
+    "_id": "va-16",
+    "company": {
+      "id": "co-16",
+      "name": "Zhetisu Logistics"
+    },
+    "title": "Design Intern",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-27T09:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 15
+  },
+  {
+    "_id": "va-17",
+    "company": {
+      "id": "co-17",
+      "name": "Altai Logistics"
+    },
+    "title": "DevOps Engineer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-29T10:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 18
+  },
+  {
+    "_id": "va-18",
+    "company": {
+      "id": "co-18",
+      "name": "Aspan Logistics"
+    },
+    "title": "Design Intern",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-03T12:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 22
+  },
+  {
+    "_id": "va-19",
+    "company": {
+      "id": "co-19",
+      "name": "Tarlan Logistics"
+    },
+    "title": "Business Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-18T13:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 20
+  },
+  {
+    "_id": "va-20",
+    "company": {
+      "id": "co-20",
+      "name": "Baiterek Logistics"
+    },
+    "title": "QA Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-01T16:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 18
+  },
+  {
+    "_id": "va-21",
+    "company": {
+      "id": "co-21",
+      "name": "Arka Studio"
+    },
+    "title": "Python Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-16T15:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 18
+  },
+  {
+    "_id": "va-22",
+    "company": {
+      "id": "co-22",
+      "name": "Alatau Studio"
+    },
+    "title": "Python Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-26T10:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 19
+  },
+  {
+    "_id": "va-23",
+    "company": {
+      "id": "co-23",
+      "name": "Samal Studio"
+    },
+    "title": "Business Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-28T10:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 12
+  },
+  {
+    "_id": "va-24",
+    "company": {
+      "id": "co-24",
+      "name": "Orda Studio"
+    },
+    "title": "Business Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-28T13:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 16
+  },
+  {
+    "_id": "va-25",
+    "company": {
+      "id": "co-25",
+      "name": "Tumar Studio"
+    },
+    "title": "Backend Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-18T15:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 21
+  },
+  {
+    "_id": "va-26",
+    "company": {
+      "id": "co-26",
+      "name": "Zhetisu Studio"
+    },
+    "title": "Backend Developer",
+    "city": "Aktobe",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-07T10:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 12
+  },
+  {
+    "_id": "va-27",
+    "company": {
+      "id": "co-27",
+      "name": "Altai Studio"
+    },
+    "title": "Frontend Developer",
+    "city": "Karaganda",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-19T16:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 14
+  },
+  {
+    "_id": "va-28",
+    "company": {
+      "id": "co-28",
+      "name": "Aspan Studio"
+    },
+    "title": "Business Analyst",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-08T12:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 19
+  },
+  {
+    "_id": "va-29",
+    "company": {
+      "id": "co-29",
+      "name": "Tarlan Studio"
+    },
+    "title": "Data Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-16T11:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 23
+  },
+  {
+    "_id": "va-30",
+    "company": {
+      "id": "co-30",
+      "name": "Baiterek Studio"
+    },
+    "title": "Frontend Developer",
+    "city": "Shymkent",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-26T16:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 15
+  },
+  {
+    "_id": "va-31",
+    "company": {
+      "id": "co-31",
+      "name": "Arka Retail"
+    },
+    "title": "Python Developer",
+    "city": "Almaty",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-20T12:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 19
+  },
+  {
+    "_id": "va-32",
+    "company": {
+      "id": "co-32",
+      "name": "Alatau Retail"
+    },
+    "title": "Backend Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-15T10:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 24
+  },
+  {
+    "_id": "va-33",
+    "company": {
+      "id": "co-33",
+      "name": "Samal Retail"
+    },
+    "title": "Python Developer",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-27T15:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 17
+  },
+  {
+    "_id": "va-34",
+    "company": {
+      "id": "co-34",
+      "name": "Orda Retail"
+    },
+    "title": "Data Analyst",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-04T12:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 10
+  },
+  {
+    "_id": "va-35",
+    "company": {
+      "id": "co-35",
+      "name": "Tumar Retail"
+    },
+    "title": "Python Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-16T15:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 17
+  },
+  {
+    "_id": "va-36",
+    "company": {
+      "id": "co-36",
+      "name": "Zhetisu Retail"
+    },
+    "title": "Business Analyst",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-01T13:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 17
+  },
+  {
+    "_id": "va-37",
+    "company": {
+      "id": "co-37",
+      "name": "Altai Retail"
+    },
+    "title": "Business Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-21T14:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-38",
+    "company": {
+      "id": "co-38",
+      "name": "Aspan Retail"
+    },
+    "title": "Data Analyst",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-04T08:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 15
+  },
+  {
+    "_id": "va-39",
+    "company": {
+      "id": "co-39",
+      "name": "Tarlan Retail"
+    },
+    "title": "Data Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-14T12:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-40",
+    "company": {
+      "id": "co-40",
+      "name": "Baiterek Retail"
+    },
+    "title": "Data Analyst",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-23T14:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-41",
+    "company": {
+      "id": "co-41",
+      "name": "Arka Finance"
+    },
+    "title": "Frontend Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-19T13:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 10
+  },
+  {
+    "_id": "va-42",
+    "company": {
+      "id": "co-42",
+      "name": "Saryarka Labs"
+    },
+    "title": "QA Engineer",
+    "city": "Astana",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-06T15:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 14
+  },
+  {
+    "_id": "va-43",
+    "company": {
+      "id": "co-43",
+      "name": "Samal Finance"
+    },
+    "title": "QA Engineer",
+    "city": "Astana",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-25T08:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 13
+  },
+  {
+    "_id": "va-44",
+    "company": {
+      "id": "co-44",
+      "name": "Orda Finance"
+    },
+    "title": "QA Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-25T15:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 12
+  },
+  {
+    "_id": "va-45",
+    "company": {
+      "id": "co-45",
+      "name": "Tumar Finance"
+    },
+    "title": "DevOps Engineer",
+    "city": "Astana",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-19T16:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 10
+  },
+  {
+    "_id": "va-46",
+    "company": {
+      "id": "co-46",
+      "name": "Zhetisu Finance"
+    },
+    "title": "Frontend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-11T14:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 13
+  },
+  {
+    "_id": "va-47",
+    "company": {
+      "id": "co-47",
+      "name": "Altai Finance"
+    },
+    "title": "Data Analyst",
+    "city": "Shymkent",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-26T10:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 12
+  },
+  {
+    "_id": "va-48",
+    "company": {
+      "id": "co-48",
+      "name": "Aspan Finance"
+    },
+    "title": "Backend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-12T16:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 12
+  },
+  {
+    "_id": "va-49",
+    "company": {
+      "id": "co-49",
+      "name": "Tarlan Finance"
+    },
+    "title": "Design Intern",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-10T08:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 10
+  },
+  {
+    "_id": "va-50",
+    "company": {
+      "id": "co-50",
+      "name": "Baiterek Finance"
+    },
+    "title": "Design Intern",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-26T16:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-51",
+    "company": {
+      "id": "co-51",
+      "name": "Arka Software"
+    },
+    "title": "Frontend Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-31T13:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-52",
+    "company": {
+      "id": "co-52",
+      "name": "Alatau Software"
+    },
+    "title": "Design Intern",
+    "city": "Almaty",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-20T08:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 10
+  },
+  {
+    "_id": "va-53",
+    "company": {
+      "id": "co-53",
+      "name": "Samal Software"
+    },
+    "title": "Frontend Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-01T15:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 11
+  },
+  {
+    "_id": "va-54",
+    "company": {
+      "id": "co-54",
+      "name": "Orda Software"
+    },
+    "title": "Backend Developer",
+    "city": "Aktobe",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-16T10:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 10
+  },
+  {
+    "_id": "va-55",
+    "company": {
+      "id": "co-55",
+      "name": "Tumar Software"
+    },
+    "title": "QA Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-24T15:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 13
+  },
+  {
+    "_id": "va-56",
+    "company": {
+      "id": "co-56",
+      "name": "Zhetisu Software"
+    },
+    "title": "Design Intern",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-04T10:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 12
+  },
+  {
+    "_id": "va-57",
+    "company": {
+      "id": "co-57",
+      "name": "Altai Software"
+    },
+    "title": "Data Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-31T11:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 10
+  },
+  {
+    "_id": "va-58",
+    "company": {
+      "id": "co-58",
+      "name": "Aspan Software"
+    },
+    "title": "Frontend Developer",
+    "city": "Karaganda",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-20T10:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-59",
+    "company": {
+      "id": "co-59",
+      "name": "Tarlan Software"
+    },
+    "title": "Design Intern",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-05T09:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 13
+  },
+  {
+    "_id": "va-60",
+    "company": {
+      "id": "co-60",
+      "name": "Baiterek Software"
+    },
+    "title": "Python Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-29T09:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-61",
+    "company": {
+      "id": "co-1",
+      "name": "Arka Systems"
+    },
+    "title": "Business Analyst",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-29T08:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 13
+  },
+  {
+    "_id": "va-62",
+    "company": {
+      "id": "co-2",
+      "name": "Alatau Systems"
+    },
+    "title": "Backend Developer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-08T13:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 16
+  },
+  {
+    "_id": "va-63",
+    "company": {
+      "id": "co-3",
+      "name": "Samal Systems"
+    },
+    "title": "Python Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-20T14:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-64",
+    "company": {
+      "id": "co-4",
+      "name": "Orda Systems"
+    },
+    "title": "Python Developer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-26T12:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 20
+  },
+  {
+    "_id": "va-65",
+    "company": {
+      "id": "co-5",
+      "name": "Tumar Systems"
+    },
+    "title": "Frontend Developer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-14T14:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 12
+  },
+  {
+    "_id": "va-66",
+    "company": {
+      "id": "co-6",
+      "name": "Zhetisu Systems"
+    },
+    "title": "Data Analyst",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-28T13:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 16
+  },
+  {
+    "_id": "va-67",
+    "company": {
+      "id": "co-7",
+      "name": "Altai Systems"
+    },
+    "title": "Backend Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-09T11:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 11
+  },
+  {
+    "_id": "va-68",
+    "company": {
+      "id": "co-8",
+      "name": "Aspan Systems"
+    },
+    "title": "Business Analyst",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-21T09:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 10
+  },
+  {
+    "_id": "va-69",
+    "company": {
+      "id": "co-9",
+      "name": "Tarlan Systems"
+    },
+    "title": "Python Developer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-10T09:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-70",
+    "company": {
+      "id": "co-10",
+      "name": "Baiterek Systems"
+    },
+    "title": "Python Developer",
+    "city": "Shymkent",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-15T16:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-71",
+    "company": {
+      "id": "co-11",
+      "name": "Arka Logistics"
+    },
+    "title": "Data Analyst",
+    "city": "Astana",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-23T14:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 10
+  },
+  {
+    "_id": "va-72",
+    "company": {
+      "id": "co-12",
+      "name": "Alatau Logistics"
+    },
+    "title": "Backend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-19T15:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 12
+  },
+  {
+    "_id": "va-73",
+    "company": {
+      "id": "co-13",
+      "name": "Samal Logistics"
+    },
+    "title": "Business Analyst",
+    "city": "Aktobe",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-11T15:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-74",
+    "company": {
+      "id": "co-14",
+      "name": "Orda Logistics"
+    },
+    "title": "Data Analyst",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-31T15:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 13
+  },
+  {
+    "_id": "va-75",
+    "company": {
+      "id": "co-15",
+      "name": "Tumar Logistics"
+    },
+    "title": "QA Engineer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-26T15:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-76",
+    "company": {
+      "id": "co-16",
+      "name": "Zhetisu Logistics"
+    },
+    "title": "Business Analyst",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-02T12:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 13
+  },
+  {
+    "_id": "va-77",
+    "company": {
+      "id": "co-17",
+      "name": "Altai Logistics"
+    },
+    "title": "Python Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-12T08:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-78",
+    "company": {
+      "id": "co-18",
+      "name": "Aspan Logistics"
+    },
+    "title": "Backend Developer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-02T12:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-79",
+    "company": {
+      "id": "co-19",
+      "name": "Tarlan Logistics"
+    },
+    "title": "Data Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-31T15:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-80",
+    "company": {
+      "id": "co-20",
+      "name": "Baiterek Logistics"
+    },
+    "title": "Data Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-31T15:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 10
+  },
+  {
+    "_id": "va-81",
+    "company": {
+      "id": "co-42",
+      "name": "Saryarka Labs"
+    },
+    "title": "Junior Data Analyst",
+    "city": "Astana",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-12-02T08:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Build weekly sales reports and check data quality.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 1
+  },
+  {
+    "_id": "va-82",
+    "company": {
+      "id": "co-22",
+      "name": "Alatau Studio"
+    },
+    "title": "Python Developer",
+    "city": "Almaty",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-06T16:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-83",
+    "company": {
+      "id": "co-23",
+      "name": "Samal Studio"
+    },
+    "title": "Python Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-03T10:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-84",
+    "company": {
+      "id": "co-24",
+      "name": "Orda Studio"
+    },
+    "title": "Backend Developer",
+    "city": "Astana",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-03T12:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-85",
+    "company": {
+      "id": "co-25",
+      "name": "Tumar Studio"
+    },
+    "title": "Design Intern",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-20T11:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-86",
+    "company": {
+      "id": "co-26",
+      "name": "Zhetisu Studio"
+    },
+    "title": "Frontend Developer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-11T13:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 14
+  },
+  {
+    "_id": "va-87",
+    "company": {
+      "id": "co-27",
+      "name": "Altai Studio"
+    },
+    "title": "QA Engineer",
+    "city": "Karaganda",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-14T14:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 11
+  },
+  {
+    "_id": "va-88",
+    "company": {
+      "id": "co-28",
+      "name": "Aspan Studio"
+    },
+    "title": "Business Analyst",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-11T13:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-89",
+    "company": {
+      "id": "co-29",
+      "name": "Tarlan Studio"
+    },
+    "title": "Business Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-28T10:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 11
+  },
+  {
+    "_id": "va-90",
+    "company": {
+      "id": "co-30",
+      "name": "Baiterek Studio"
+    },
+    "title": "Backend Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-18T14:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 10
+  },
+  {
+    "_id": "va-91",
+    "company": {
+      "id": "co-31",
+      "name": "Arka Retail"
+    },
+    "title": "Design Intern",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-22T13:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 11
+  },
+  {
+    "_id": "va-92",
+    "company": {
+      "id": "co-32",
+      "name": "Alatau Retail"
+    },
+    "title": "Data Analyst",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-03T09:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-93",
+    "company": {
+      "id": "co-33",
+      "name": "Samal Retail"
+    },
+    "title": "DevOps Engineer",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-31T08:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 13
+  },
+  {
+    "_id": "va-94",
+    "company": {
+      "id": "co-34",
+      "name": "Orda Retail"
+    },
+    "title": "Business Analyst",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-11T16:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-95",
+    "company": {
+      "id": "co-35",
+      "name": "Tumar Retail"
+    },
+    "title": "Design Intern",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-11T12:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-96",
+    "company": {
+      "id": "co-36",
+      "name": "Zhetisu Retail"
+    },
+    "title": "Data Analyst",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-24T08:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-97",
+    "company": {
+      "id": "co-37",
+      "name": "Altai Retail"
+    },
+    "title": "Python Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-10T09:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-98",
+    "company": {
+      "id": "co-38",
+      "name": "Aspan Retail"
+    },
+    "title": "Python Developer",
+    "city": "Shymkent",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-25T10:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-99",
+    "company": {
+      "id": "co-39",
+      "name": "Tarlan Retail"
+    },
+    "title": "DevOps Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-16T12:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 14
+  },
+  {
+    "_id": "va-100",
+    "company": {
+      "id": "co-40",
+      "name": "Baiterek Retail"
+    },
+    "title": "Python Developer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-19T15:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-101",
+    "company": {
+      "id": "co-41",
+      "name": "Arka Finance"
+    },
+    "title": "Backend Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-13T09:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 13
+  },
+  {
+    "_id": "va-102",
+    "company": {
+      "id": "co-42",
+      "name": "Saryarka Labs"
+    },
+    "title": "Frontend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-21T12:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-103",
+    "company": {
+      "id": "co-43",
+      "name": "Samal Finance"
+    },
+    "title": "Data Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-21T09:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-104",
+    "company": {
+      "id": "co-44",
+      "name": "Orda Finance"
+    },
+    "title": "Python Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-22T15:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-105",
+    "company": {
+      "id": "co-45",
+      "name": "Tumar Finance"
+    },
+    "title": "QA Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-30T11:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-106",
+    "company": {
+      "id": "co-46",
+      "name": "Zhetisu Finance"
+    },
+    "title": "Backend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-27T10:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-107",
+    "company": {
+      "id": "co-47",
+      "name": "Altai Finance"
+    },
+    "title": "DevOps Engineer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-07T15:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 12
+  },
+  {
+    "_id": "va-108",
+    "company": {
+      "id": "co-48",
+      "name": "Aspan Finance"
+    },
+    "title": "Python Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-13T14:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-109",
+    "company": {
+      "id": "co-49",
+      "name": "Tarlan Finance"
+    },
+    "title": "DevOps Engineer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-30T15:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-110",
+    "company": {
+      "id": "co-50",
+      "name": "Baiterek Finance"
+    },
+    "title": "Frontend Developer",
+    "city": "Almaty",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-21T10:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-111",
+    "company": {
+      "id": "co-51",
+      "name": "Arka Software"
+    },
+    "title": "DevOps Engineer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-05T13:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-112",
+    "company": {
+      "id": "co-52",
+      "name": "Alatau Software"
+    },
+    "title": "Frontend Developer",
+    "city": "Almaty",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-16T16:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 12
+  },
+  {
+    "_id": "va-113",
+    "company": {
+      "id": "co-53",
+      "name": "Samal Software"
+    },
+    "title": "QA Engineer",
+    "city": "Shymkent",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-09T12:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-114",
+    "company": {
+      "id": "co-54",
+      "name": "Orda Software"
+    },
+    "title": "Data Analyst",
+    "city": "Aktobe",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-02T15:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 10
+  },
+  {
+    "_id": "va-115",
+    "company": {
+      "id": "co-55",
+      "name": "Tumar Software"
+    },
+    "title": "Backend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-21T12:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-116",
+    "company": {
+      "id": "co-56",
+      "name": "Zhetisu Software"
+    },
+    "title": "Data Analyst",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-18T14:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-117",
+    "company": {
+      "id": "co-57",
+      "name": "Altai Software"
+    },
+    "title": "Frontend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-07T15:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 11
+  },
+  {
+    "_id": "va-118",
+    "company": {
+      "id": "co-58",
+      "name": "Aspan Software"
+    },
+    "title": "Backend Developer",
+    "city": "Karaganda",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-03T10:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 12
+  },
+  {
+    "_id": "va-119",
+    "company": {
+      "id": "co-59",
+      "name": "Tarlan Software"
+    },
+    "title": "Business Analyst",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-13T11:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 10
+  },
+  {
+    "_id": "va-120",
+    "company": {
+      "id": "co-60",
+      "name": "Baiterek Software"
+    },
+    "title": "QA Engineer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-01T08:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-121",
+    "company": {
+      "id": "co-1",
+      "name": "Arka Systems"
+    },
+    "title": "Backend Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-02T11:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-122",
+    "company": {
+      "id": "co-2",
+      "name": "Alatau Systems"
+    },
+    "title": "Business Analyst",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-28T14:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-123",
+    "company": {
+      "id": "co-3",
+      "name": "Samal Systems"
+    },
+    "title": "Design Intern",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-13T12:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-124",
+    "company": {
+      "id": "co-4",
+      "name": "Orda Systems"
+    },
+    "title": "Business Analyst",
+    "city": "Aktobe",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-26T09:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-125",
+    "company": {
+      "id": "co-5",
+      "name": "Tumar Systems"
+    },
+    "title": "Backend Developer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-21T10:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-126",
+    "company": {
+      "id": "co-6",
+      "name": "Zhetisu Systems"
+    },
+    "title": "Data Analyst",
+    "city": "Almaty",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-03T14:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-127",
+    "company": {
+      "id": "co-7",
+      "name": "Altai Systems"
+    },
+    "title": "DevOps Engineer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-01T12:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 13
+  },
+  {
+    "_id": "va-128",
+    "company": {
+      "id": "co-8",
+      "name": "Aspan Systems"
+    },
+    "title": "QA Engineer",
+    "city": "Shymkent",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-01T08:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-129",
+    "company": {
+      "id": "co-9",
+      "name": "Tarlan Systems"
+    },
+    "title": "Design Intern",
+    "city": "Aktobe",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-02T13:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-130",
+    "company": {
+      "id": "co-10",
+      "name": "Baiterek Systems"
+    },
+    "title": "Design Intern",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-11T15:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-131",
+    "company": {
+      "id": "co-11",
+      "name": "Arka Logistics"
+    },
+    "title": "DevOps Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-22T09:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-132",
+    "company": {
+      "id": "co-12",
+      "name": "Alatau Logistics"
+    },
+    "title": "Backend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-05T13:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-133",
+    "company": {
+      "id": "co-13",
+      "name": "Samal Logistics"
+    },
+    "title": "Frontend Developer",
+    "city": "Aktobe",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-05T09:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-134",
+    "company": {
+      "id": "co-14",
+      "name": "Orda Logistics"
+    },
+    "title": "Data Analyst",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-07T15:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-135",
+    "company": {
+      "id": "co-15",
+      "name": "Tumar Logistics"
+    },
+    "title": "Data Analyst",
+    "city": "Almaty",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-24T09:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 11
+  },
+  {
+    "_id": "va-136",
+    "company": {
+      "id": "co-16",
+      "name": "Zhetisu Logistics"
+    },
+    "title": "DevOps Engineer",
+    "city": "Karaganda",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-28T08:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-137",
+    "company": {
+      "id": "co-17",
+      "name": "Altai Logistics"
+    },
+    "title": "Design Intern",
+    "city": "Shymkent",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-20T16:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-138",
+    "company": {
+      "id": "co-18",
+      "name": "Aspan Logistics"
+    },
+    "title": "Business Analyst",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-30T11:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-139",
+    "company": {
+      "id": "co-19",
+      "name": "Tarlan Logistics"
+    },
+    "title": "Business Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-22T13:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-140",
+    "company": {
+      "id": "co-20",
+      "name": "Baiterek Logistics"
+    },
+    "title": "Design Intern",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-02T13:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-141",
+    "company": {
+      "id": "co-21",
+      "name": "Arka Studio"
+    },
+    "title": "Backend Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-19T15:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-142",
+    "company": {
+      "id": "co-22",
+      "name": "Alatau Studio"
+    },
+    "title": "Design Intern",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-25T09:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-143",
+    "company": {
+      "id": "co-23",
+      "name": "Samal Studio"
+    },
+    "title": "Frontend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-16T09:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-144",
+    "company": {
+      "id": "co-24",
+      "name": "Orda Studio"
+    },
+    "title": "Design Intern",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-22T16:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-145",
+    "company": {
+      "id": "co-25",
+      "name": "Tumar Studio"
+    },
+    "title": "Business Analyst",
+    "city": "Shymkent",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-09T12:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 1
+  },
+  {
+    "_id": "va-146",
+    "company": {
+      "id": "co-26",
+      "name": "Zhetisu Studio"
+    },
+    "title": "Design Intern",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-06T11:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-147",
+    "company": {
+      "id": "co-27",
+      "name": "Altai Studio"
+    },
+    "title": "QA Engineer",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-10T11:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-148",
+    "company": {
+      "id": "co-28",
+      "name": "Aspan Studio"
+    },
+    "title": "Design Intern",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-23T11:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-149",
+    "company": {
+      "id": "co-29",
+      "name": "Tarlan Studio"
+    },
+    "title": "Python Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-04T08:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-150",
+    "company": {
+      "id": "co-30",
+      "name": "Baiterek Studio"
+    },
+    "title": "Backend Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-14T15:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-151",
+    "company": {
+      "id": "co-31",
+      "name": "Arka Retail"
+    },
+    "title": "Business Analyst",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-04T10:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-152",
+    "company": {
+      "id": "co-32",
+      "name": "Alatau Retail"
+    },
+    "title": "Python Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-04T12:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-153",
+    "company": {
+      "id": "co-33",
+      "name": "Samal Retail"
+    },
+    "title": "Business Analyst",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-01T09:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-154",
+    "company": {
+      "id": "co-34",
+      "name": "Orda Retail"
+    },
+    "title": "Business Analyst",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-11T13:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-155",
+    "company": {
+      "id": "co-35",
+      "name": "Tumar Retail"
+    },
+    "title": "Backend Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-31T09:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-156",
+    "company": {
+      "id": "co-36",
+      "name": "Zhetisu Retail"
+    },
+    "title": "Design Intern",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-17T09:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-157",
+    "company": {
+      "id": "co-37",
+      "name": "Altai Retail"
+    },
+    "title": "Data Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-18T13:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-158",
+    "company": {
+      "id": "co-38",
+      "name": "Aspan Retail"
+    },
+    "title": "Python Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-13T16:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-159",
+    "company": {
+      "id": "co-39",
+      "name": "Tarlan Retail"
+    },
+    "title": "DevOps Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-15T15:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-160",
+    "company": {
+      "id": "co-40",
+      "name": "Baiterek Retail"
+    },
+    "title": "Data Analyst",
+    "city": "Aktobe",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-15T09:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-161",
+    "company": {
+      "id": "co-41",
+      "name": "Arka Finance"
+    },
+    "title": "Backend Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-05T15:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-162",
+    "company": {
+      "id": "co-42",
+      "name": "Saryarka Labs"
+    },
+    "title": "QA Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-30T16:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-163",
+    "company": {
+      "id": "co-43",
+      "name": "Samal Finance"
+    },
+    "title": "QA Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-10T13:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-164",
+    "company": {
+      "id": "co-44",
+      "name": "Orda Finance"
+    },
+    "title": "Python Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-16T08:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-165",
+    "company": {
+      "id": "co-45",
+      "name": "Tumar Finance"
+    },
+    "title": "Backend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-29T13:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-166",
+    "company": {
+      "id": "co-46",
+      "name": "Zhetisu Finance"
+    },
+    "title": "Backend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-07T08:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-167",
+    "company": {
+      "id": "co-47",
+      "name": "Altai Finance"
+    },
+    "title": "Python Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-04T16:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-168",
+    "company": {
+      "id": "co-48",
+      "name": "Aspan Finance"
+    },
+    "title": "DevOps Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-05T10:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-169",
+    "company": {
+      "id": "co-49",
+      "name": "Tarlan Finance"
+    },
+    "title": "Backend Developer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-26T15:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-170",
+    "company": {
+      "id": "co-50",
+      "name": "Baiterek Finance"
+    },
+    "title": "Python Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-23T08:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-171",
+    "company": {
+      "id": "co-51",
+      "name": "Arka Software"
+    },
+    "title": "DevOps Engineer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-04T14:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 11
+  },
+  {
+    "_id": "va-172",
+    "company": {
+      "id": "co-52",
+      "name": "Alatau Software"
+    },
+    "title": "Backend Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-28T12:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-173",
+    "company": {
+      "id": "co-53",
+      "name": "Samal Software"
+    },
+    "title": "Design Intern",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-30T09:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-174",
+    "company": {
+      "id": "co-54",
+      "name": "Orda Software"
+    },
+    "title": "Python Developer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-23T10:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-175",
+    "company": {
+      "id": "co-55",
+      "name": "Tumar Software"
+    },
+    "title": "Python Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-29T12:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-176",
+    "company": {
+      "id": "co-56",
+      "name": "Zhetisu Software"
+    },
+    "title": "Design Intern",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-21T13:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-177",
+    "company": {
+      "id": "co-57",
+      "name": "Altai Software"
+    },
+    "title": "QA Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-01T13:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-178",
+    "company": {
+      "id": "co-58",
+      "name": "Aspan Software"
+    },
+    "title": "QA Engineer",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-15T11:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-179",
+    "company": {
+      "id": "co-59",
+      "name": "Tarlan Software"
+    },
+    "title": "Frontend Developer",
+    "city": "Almaty",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-02T15:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-180",
+    "company": {
+      "id": "co-60",
+      "name": "Baiterek Software"
+    },
+    "title": "QA Engineer",
+    "city": "Almaty",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-28T11:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-181",
+    "company": {
+      "id": "co-1",
+      "name": "Arka Systems"
+    },
+    "title": "Business Analyst",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-26T15:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-182",
+    "company": {
+      "id": "co-2",
+      "name": "Alatau Systems"
+    },
+    "title": "Business Analyst",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-13T15:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-183",
+    "company": {
+      "id": "co-3",
+      "name": "Samal Systems"
+    },
+    "title": "Business Analyst",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-25T12:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-184",
+    "company": {
+      "id": "co-4",
+      "name": "Orda Systems"
+    },
+    "title": "DevOps Engineer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-15T11:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-185",
+    "company": {
+      "id": "co-5",
+      "name": "Tumar Systems"
+    },
+    "title": "Frontend Developer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-21T11:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-186",
+    "company": {
+      "id": "co-6",
+      "name": "Zhetisu Systems"
+    },
+    "title": "Business Analyst",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-01T10:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-187",
+    "company": {
+      "id": "co-7",
+      "name": "Altai Systems"
+    },
+    "title": "Data Analyst",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-08T08:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-188",
+    "company": {
+      "id": "co-8",
+      "name": "Aspan Systems"
+    },
+    "title": "Data Analyst",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-08T16:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-189",
+    "company": {
+      "id": "co-9",
+      "name": "Tarlan Systems"
+    },
+    "title": "Backend Developer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-09T08:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 10
+  },
+  {
+    "_id": "va-190",
+    "company": {
+      "id": "co-10",
+      "name": "Baiterek Systems"
+    },
+    "title": "Data Analyst",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-20T10:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-191",
+    "company": {
+      "id": "co-11",
+      "name": "Arka Logistics"
+    },
+    "title": "DevOps Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-04T13:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-192",
+    "company": {
+      "id": "co-12",
+      "name": "Alatau Logistics"
+    },
+    "title": "Backend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-08T11:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 10
+  },
+  {
+    "_id": "va-193",
+    "company": {
+      "id": "co-13",
+      "name": "Samal Logistics"
+    },
+    "title": "DevOps Engineer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-31T10:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 14
+  },
+  {
+    "_id": "va-194",
+    "company": {
+      "id": "co-14",
+      "name": "Orda Logistics"
+    },
+    "title": "DevOps Engineer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-27T12:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-195",
+    "company": {
+      "id": "co-15",
+      "name": "Tumar Logistics"
+    },
+    "title": "DevOps Engineer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-21T11:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-196",
+    "company": {
+      "id": "co-16",
+      "name": "Zhetisu Logistics"
+    },
+    "title": "Backend Developer",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-10T13:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 12
+  },
+  {
+    "_id": "va-197",
+    "company": {
+      "id": "co-17",
+      "name": "Altai Logistics"
+    },
+    "title": "QA Engineer",
+    "city": "Shymkent",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-26T08:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-198",
+    "company": {
+      "id": "co-18",
+      "name": "Aspan Logistics"
+    },
+    "title": "Python Developer",
+    "city": "Aktobe",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-05T12:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 11
+  },
+  {
+    "_id": "va-199",
+    "company": {
+      "id": "co-19",
+      "name": "Tarlan Logistics"
+    },
+    "title": "QA Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-21T08:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-200",
+    "company": {
+      "id": "co-20",
+      "name": "Baiterek Logistics"
+    },
+    "title": "Python Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-20T11:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-201",
+    "company": {
+      "id": "co-21",
+      "name": "Arka Studio"
+    },
+    "title": "Business Analyst",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-12T12:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 2
+  },
+  {
+    "_id": "va-202",
+    "company": {
+      "id": "co-22",
+      "name": "Alatau Studio"
+    },
+    "title": "Design Intern",
+    "city": "Almaty",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-05T09:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-203",
+    "company": {
+      "id": "co-23",
+      "name": "Samal Studio"
+    },
+    "title": "Data Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-18T11:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-204",
+    "company": {
+      "id": "co-24",
+      "name": "Orda Studio"
+    },
+    "title": "DevOps Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-12T08:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-205",
+    "company": {
+      "id": "co-25",
+      "name": "Tumar Studio"
+    },
+    "title": "Data Analyst",
+    "city": "Shymkent",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-06T15:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-206",
+    "company": {
+      "id": "co-26",
+      "name": "Zhetisu Studio"
+    },
+    "title": "Data Analyst",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-13T12:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-207",
+    "company": {
+      "id": "co-27",
+      "name": "Altai Studio"
+    },
+    "title": "Frontend Developer",
+    "city": "Karaganda",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-05T10:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 1
+  },
+  {
+    "_id": "va-208",
+    "company": {
+      "id": "co-28",
+      "name": "Aspan Studio"
+    },
+    "title": "Frontend Developer",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-20T14:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-209",
+    "company": {
+      "id": "co-29",
+      "name": "Tarlan Studio"
+    },
+    "title": "Business Analyst",
+    "city": "Astana",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-27T09:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-210",
+    "company": {
+      "id": "co-30",
+      "name": "Baiterek Studio"
+    },
+    "title": "Backend Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-30T11:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-211",
+    "company": {
+      "id": "co-31",
+      "name": "Arka Retail"
+    },
+    "title": "Design Intern",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-30T15:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-212",
+    "company": {
+      "id": "co-32",
+      "name": "Alatau Retail"
+    },
+    "title": "Frontend Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-08T13:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 2
+  },
+  {
+    "_id": "va-213",
+    "company": {
+      "id": "co-33",
+      "name": "Samal Retail"
+    },
+    "title": "QA Engineer",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-04T10:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-214",
+    "company": {
+      "id": "co-34",
+      "name": "Orda Retail"
+    },
+    "title": "Business Analyst",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-20T10:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-215",
+    "company": {
+      "id": "co-35",
+      "name": "Tumar Retail"
+    },
+    "title": "Python Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-31T12:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-216",
+    "company": {
+      "id": "co-36",
+      "name": "Zhetisu Retail"
+    },
+    "title": "DevOps Engineer",
+    "city": "Karaganda",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-11T09:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 1
+  },
+  {
+    "_id": "va-217",
+    "company": {
+      "id": "co-37",
+      "name": "Altai Retail"
+    },
+    "title": "Frontend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-11T15:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-218",
+    "company": {
+      "id": "co-38",
+      "name": "Aspan Retail"
+    },
+    "title": "Python Developer",
+    "city": "Shymkent",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-10T11:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-219",
+    "company": {
+      "id": "co-39",
+      "name": "Tarlan Retail"
+    },
+    "title": "Frontend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-27T12:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-220",
+    "company": {
+      "id": "co-40",
+      "name": "Baiterek Retail"
+    },
+    "title": "Design Intern",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-18T13:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-221",
+    "company": {
+      "id": "co-41",
+      "name": "Arka Finance"
+    },
+    "title": "Frontend Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-16T14:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-222",
+    "company": {
+      "id": "co-42",
+      "name": "Saryarka Labs"
+    },
+    "title": "Design Intern",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-23T10:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-223",
+    "company": {
+      "id": "co-43",
+      "name": "Samal Finance"
+    },
+    "title": "Python Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-03T09:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-224",
+    "company": {
+      "id": "co-44",
+      "name": "Orda Finance"
+    },
+    "title": "QA Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-20T13:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-225",
+    "company": {
+      "id": "co-45",
+      "name": "Tumar Finance"
+    },
+    "title": "Backend Developer",
+    "city": "Astana",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-07T10:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-226",
+    "company": {
+      "id": "co-46",
+      "name": "Zhetisu Finance"
+    },
+    "title": "Data Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-10T13:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-227",
+    "company": {
+      "id": "co-47",
+      "name": "Altai Finance"
+    },
+    "title": "Design Intern",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-31T16:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-228",
+    "company": {
+      "id": "co-48",
+      "name": "Aspan Finance"
+    },
+    "title": "Frontend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-13T08:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-229",
+    "company": {
+      "id": "co-49",
+      "name": "Tarlan Finance"
+    },
+    "title": "QA Engineer",
+    "city": "Aktobe",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-20T13:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-230",
+    "company": {
+      "id": "co-50",
+      "name": "Baiterek Finance"
+    },
+    "title": "Python Developer",
+    "city": "Almaty",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-08T12:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-231",
+    "company": {
+      "id": "co-51",
+      "name": "Arka Software"
+    },
+    "title": "Python Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-21T16:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-232",
+    "company": {
+      "id": "co-52",
+      "name": "Alatau Software"
+    },
+    "title": "DevOps Engineer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-04T13:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-233",
+    "company": {
+      "id": "co-53",
+      "name": "Samal Software"
+    },
+    "title": "Python Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-27T13:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-234",
+    "company": {
+      "id": "co-54",
+      "name": "Orda Software"
+    },
+    "title": "Frontend Developer",
+    "city": "Aktobe",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-24T08:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-235",
+    "company": {
+      "id": "co-55",
+      "name": "Tumar Software"
+    },
+    "title": "Business Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-15T16:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-236",
+    "company": {
+      "id": "co-56",
+      "name": "Zhetisu Software"
+    },
+    "title": "QA Engineer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-22T09:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-237",
+    "company": {
+      "id": "co-57",
+      "name": "Altai Software"
+    },
+    "title": "Design Intern",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-29T12:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 2
+  },
+  {
+    "_id": "va-238",
+    "company": {
+      "id": "co-58",
+      "name": "Aspan Software"
+    },
+    "title": "Frontend Developer",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-13T14:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-239",
+    "company": {
+      "id": "co-59",
+      "name": "Tarlan Software"
+    },
+    "title": "DevOps Engineer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-23T09:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-240",
+    "company": {
+      "id": "co-60",
+      "name": "Baiterek Software"
+    },
+    "title": "Python Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-27T13:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-241",
+    "company": {
+      "id": "co-1",
+      "name": "Arka Systems"
+    },
+    "title": "Business Analyst",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-01T09:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-242",
+    "company": {
+      "id": "co-2",
+      "name": "Alatau Systems"
+    },
+    "title": "Python Developer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-24T13:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-243",
+    "company": {
+      "id": "co-3",
+      "name": "Samal Systems"
+    },
+    "title": "Design Intern",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-02T13:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-244",
+    "company": {
+      "id": "co-4",
+      "name": "Orda Systems"
+    },
+    "title": "Business Analyst",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-30T13:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-245",
+    "company": {
+      "id": "co-5",
+      "name": "Tumar Systems"
+    },
+    "title": "Data Analyst",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-15T13:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-246",
+    "company": {
+      "id": "co-6",
+      "name": "Zhetisu Systems"
+    },
+    "title": "Frontend Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-21T16:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-247",
+    "company": {
+      "id": "co-7",
+      "name": "Altai Systems"
+    },
+    "title": "Python Developer",
+    "city": "Almaty",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-03T16:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-248",
+    "company": {
+      "id": "co-8",
+      "name": "Aspan Systems"
+    },
+    "title": "DevOps Engineer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-16T12:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-249",
+    "company": {
+      "id": "co-9",
+      "name": "Tarlan Systems"
+    },
+    "title": "Business Analyst",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-25T13:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-250",
+    "company": {
+      "id": "co-10",
+      "name": "Baiterek Systems"
+    },
+    "title": "Design Intern",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-29T16:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-251",
+    "company": {
+      "id": "co-11",
+      "name": "Arka Logistics"
+    },
+    "title": "QA Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-24T11:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-252",
+    "company": {
+      "id": "co-12",
+      "name": "Alatau Logistics"
+    },
+    "title": "Data Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-09T16:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-253",
+    "company": {
+      "id": "co-13",
+      "name": "Samal Logistics"
+    },
+    "title": "Python Developer",
+    "city": "Aktobe",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-20T09:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-254",
+    "company": {
+      "id": "co-14",
+      "name": "Orda Logistics"
+    },
+    "title": "DevOps Engineer",
+    "city": "Shymkent",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-30T09:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 2
+  },
+  {
+    "_id": "va-255",
+    "company": {
+      "id": "co-15",
+      "name": "Tumar Logistics"
+    },
+    "title": "Python Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-16T09:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-256",
+    "company": {
+      "id": "co-16",
+      "name": "Zhetisu Logistics"
+    },
+    "title": "QA Engineer",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-09T16:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-257",
+    "company": {
+      "id": "co-17",
+      "name": "Altai Logistics"
+    },
+    "title": "Data Analyst",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-04T08:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-258",
+    "company": {
+      "id": "co-18",
+      "name": "Aspan Logistics"
+    },
+    "title": "Backend Developer",
+    "city": "Aktobe",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-18T14:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-259",
+    "company": {
+      "id": "co-19",
+      "name": "Tarlan Logistics"
+    },
+    "title": "DevOps Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-11T16:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-260",
+    "company": {
+      "id": "co-20",
+      "name": "Baiterek Logistics"
+    },
+    "title": "Data Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-18T14:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-261",
+    "company": {
+      "id": "co-21",
+      "name": "Arka Studio"
+    },
+    "title": "Design Intern",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-20T08:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-262",
+    "company": {
+      "id": "co-22",
+      "name": "Alatau Studio"
+    },
+    "title": "Design Intern",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-29T15:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-263",
+    "company": {
+      "id": "co-23",
+      "name": "Samal Studio"
+    },
+    "title": "Frontend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-23T08:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-264",
+    "company": {
+      "id": "co-24",
+      "name": "Orda Studio"
+    },
+    "title": "Python Developer",
+    "city": "Astana",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-08T09:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-265",
+    "company": {
+      "id": "co-25",
+      "name": "Tumar Studio"
+    },
+    "title": "Data Analyst",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-27T13:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-266",
+    "company": {
+      "id": "co-26",
+      "name": "Zhetisu Studio"
+    },
+    "title": "Business Analyst",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-14T11:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-267",
+    "company": {
+      "id": "co-27",
+      "name": "Altai Studio"
+    },
+    "title": "Backend Developer",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-22T09:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-268",
+    "company": {
+      "id": "co-28",
+      "name": "Aspan Studio"
+    },
+    "title": "Frontend Developer",
+    "city": "Karaganda",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-02T09:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 2
+  },
+  {
+    "_id": "va-269",
+    "company": {
+      "id": "co-29",
+      "name": "Tarlan Studio"
+    },
+    "title": "Design Intern",
+    "city": "Astana",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-22T09:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-270",
+    "company": {
+      "id": "co-30",
+      "name": "Baiterek Studio"
+    },
+    "title": "Backend Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-16T11:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-271",
+    "company": {
+      "id": "co-31",
+      "name": "Arka Retail"
+    },
+    "title": "Backend Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-28T10:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-272",
+    "company": {
+      "id": "co-32",
+      "name": "Alatau Retail"
+    },
+    "title": "Backend Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-08T10:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-273",
+    "company": {
+      "id": "co-33",
+      "name": "Samal Retail"
+    },
+    "title": "QA Engineer",
+    "city": "Karaganda",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-09T08:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-274",
+    "company": {
+      "id": "co-34",
+      "name": "Orda Retail"
+    },
+    "title": "Frontend Developer",
+    "city": "Karaganda",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-29T16:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-275",
+    "company": {
+      "id": "co-35",
+      "name": "Tumar Retail"
+    },
+    "title": "Python Developer",
+    "city": "Shymkent",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-14T14:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-276",
+    "company": {
+      "id": "co-36",
+      "name": "Zhetisu Retail"
+    },
+    "title": "Python Developer",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-11T08:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-277",
+    "company": {
+      "id": "co-37",
+      "name": "Altai Retail"
+    },
+    "title": "Data Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-27T08:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-278",
+    "company": {
+      "id": "co-38",
+      "name": "Aspan Retail"
+    },
+    "title": "Frontend Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-28T09:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-279",
+    "company": {
+      "id": "co-39",
+      "name": "Tarlan Retail"
+    },
+    "title": "Design Intern",
+    "city": "Astana",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-08T13:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-280",
+    "company": {
+      "id": "co-40",
+      "name": "Baiterek Retail"
+    },
+    "title": "Design Intern",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-23T09:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-281",
+    "company": {
+      "id": "co-41",
+      "name": "Arka Finance"
+    },
+    "title": "Data Analyst",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-22T08:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-282",
+    "company": {
+      "id": "co-42",
+      "name": "Saryarka Labs"
+    },
+    "title": "Data Analyst",
+    "city": "Astana",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-28T14:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-283",
+    "company": {
+      "id": "co-43",
+      "name": "Samal Finance"
+    },
+    "title": "Frontend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-30T11:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-284",
+    "company": {
+      "id": "co-44",
+      "name": "Orda Finance"
+    },
+    "title": "DevOps Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-25T14:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-285",
+    "company": {
+      "id": "co-45",
+      "name": "Tumar Finance"
+    },
+    "title": "Python Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-18T15:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-286",
+    "company": {
+      "id": "co-46",
+      "name": "Zhetisu Finance"
+    },
+    "title": "Frontend Developer",
+    "city": "Astana",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-22T12:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-287",
+    "company": {
+      "id": "co-47",
+      "name": "Altai Finance"
+    },
+    "title": "Design Intern",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-10T14:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-288",
+    "company": {
+      "id": "co-48",
+      "name": "Aspan Finance"
+    },
+    "title": "Design Intern",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-31T14:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-289",
+    "company": {
+      "id": "co-49",
+      "name": "Tarlan Finance"
+    },
+    "title": "Design Intern",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-10T08:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-290",
+    "company": {
+      "id": "co-50",
+      "name": "Baiterek Finance"
+    },
+    "title": "QA Engineer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-15T15:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-291",
+    "company": {
+      "id": "co-51",
+      "name": "Arka Software"
+    },
+    "title": "DevOps Engineer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-21T14:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-292",
+    "company": {
+      "id": "co-52",
+      "name": "Alatau Software"
+    },
+    "title": "Backend Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-15T14:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 2
+  },
+  {
+    "_id": "va-293",
+    "company": {
+      "id": "co-53",
+      "name": "Samal Software"
+    },
+    "title": "QA Engineer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-06T08:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-294",
+    "company": {
+      "id": "co-54",
+      "name": "Orda Software"
+    },
+    "title": "Design Intern",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-12T15:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 11
+  },
+  {
+    "_id": "va-295",
+    "company": {
+      "id": "co-55",
+      "name": "Tumar Software"
+    },
+    "title": "QA Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-24T16:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-296",
+    "company": {
+      "id": "co-56",
+      "name": "Zhetisu Software"
+    },
+    "title": "Backend Developer",
+    "city": "Shymkent",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-19T13:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 2
+  },
+  {
+    "_id": "va-297",
+    "company": {
+      "id": "co-57",
+      "name": "Altai Software"
+    },
+    "title": "Python Developer",
+    "city": "Astana",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-06T14:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-298",
+    "company": {
+      "id": "co-58",
+      "name": "Aspan Software"
+    },
+    "title": "Design Intern",
+    "city": "Karaganda",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-01T14:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-299",
+    "company": {
+      "id": "co-59",
+      "name": "Tarlan Software"
+    },
+    "title": "Python Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-24T13:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-300",
+    "company": {
+      "id": "co-60",
+      "name": "Baiterek Software"
+    },
+    "title": "Frontend Developer",
+    "city": "Almaty",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-08T14:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-301",
+    "company": {
+      "id": "co-1",
+      "name": "Arka Systems"
+    },
+    "title": "Business Analyst",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-01T08:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-302",
+    "company": {
+      "id": "co-2",
+      "name": "Alatau Systems"
+    },
+    "title": "Design Intern",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-07T10:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 1
+  },
+  {
+    "_id": "va-303",
+    "company": {
+      "id": "co-3",
+      "name": "Samal Systems"
+    },
+    "title": "DevOps Engineer",
+    "city": "Shymkent",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-15T10:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 1
+  },
+  {
+    "_id": "va-304",
+    "company": {
+      "id": "co-4",
+      "name": "Orda Systems"
+    },
+    "title": "Design Intern",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-09T14:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-305",
+    "company": {
+      "id": "co-5",
+      "name": "Tumar Systems"
+    },
+    "title": "Data Analyst",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-14T08:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-306",
+    "company": {
+      "id": "co-6",
+      "name": "Zhetisu Systems"
+    },
+    "title": "Data Analyst",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-23T15:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 2
+  },
+  {
+    "_id": "va-307",
+    "company": {
+      "id": "co-7",
+      "name": "Altai Systems"
+    },
+    "title": "DevOps Engineer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-07T15:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 1
+  },
+  {
+    "_id": "va-308",
+    "company": {
+      "id": "co-8",
+      "name": "Aspan Systems"
+    },
+    "title": "Data Analyst",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-06T16:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-309",
+    "company": {
+      "id": "co-9",
+      "name": "Tarlan Systems"
+    },
+    "title": "Business Analyst",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-24T13:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 2
+  },
+  {
+    "_id": "va-310",
+    "company": {
+      "id": "co-10",
+      "name": "Baiterek Systems"
+    },
+    "title": "Frontend Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-14T14:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-311",
+    "company": {
+      "id": "co-11",
+      "name": "Arka Logistics"
+    },
+    "title": "Business Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-24T09:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-312",
+    "company": {
+      "id": "co-12",
+      "name": "Alatau Logistics"
+    },
+    "title": "DevOps Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-08T16:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-313",
+    "company": {
+      "id": "co-13",
+      "name": "Samal Logistics"
+    },
+    "title": "DevOps Engineer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-30T13:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 1
+  },
+  {
+    "_id": "va-314",
+    "company": {
+      "id": "co-14",
+      "name": "Orda Logistics"
+    },
+    "title": "Design Intern",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-01T16:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-315",
+    "company": {
+      "id": "co-15",
+      "name": "Tumar Logistics"
+    },
+    "title": "Business Analyst",
+    "city": "Almaty",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-02T14:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-316",
+    "company": {
+      "id": "co-16",
+      "name": "Zhetisu Logistics"
+    },
+    "title": "Frontend Developer",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-04T12:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-317",
+    "company": {
+      "id": "co-17",
+      "name": "Altai Logistics"
+    },
+    "title": "Design Intern",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-15T09:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-318",
+    "company": {
+      "id": "co-18",
+      "name": "Aspan Logistics"
+    },
+    "title": "Python Developer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-18T16:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-319",
+    "company": {
+      "id": "co-19",
+      "name": "Tarlan Logistics"
+    },
+    "title": "Business Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-30T09:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-320",
+    "company": {
+      "id": "co-20",
+      "name": "Baiterek Logistics"
+    },
+    "title": "Business Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-08T10:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 2
+  },
+  {
+    "_id": "va-321",
+    "company": {
+      "id": "co-21",
+      "name": "Arka Studio"
+    },
+    "title": "Design Intern",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-07T08:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-322",
+    "company": {
+      "id": "co-22",
+      "name": "Alatau Studio"
+    },
+    "title": "Backend Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-17T14:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-323",
+    "company": {
+      "id": "co-23",
+      "name": "Samal Studio"
+    },
+    "title": "Python Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-14T08:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-324",
+    "company": {
+      "id": "co-24",
+      "name": "Orda Studio"
+    },
+    "title": "Data Analyst",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-03T16:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-325",
+    "company": {
+      "id": "co-25",
+      "name": "Tumar Studio"
+    },
+    "title": "Backend Developer",
+    "city": "Shymkent",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-11T13:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-326",
+    "company": {
+      "id": "co-26",
+      "name": "Zhetisu Studio"
+    },
+    "title": "Backend Developer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-10T16:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-327",
+    "company": {
+      "id": "co-27",
+      "name": "Altai Studio"
+    },
+    "title": "Backend Developer",
+    "city": "Karaganda",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-29T14:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-328",
+    "company": {
+      "id": "co-28",
+      "name": "Aspan Studio"
+    },
+    "title": "Design Intern",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-08-02T12:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-329",
+    "company": {
+      "id": "co-29",
+      "name": "Tarlan Studio"
+    },
+    "title": "Design Intern",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-11T09:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 2
+  },
+  {
+    "_id": "va-330",
+    "company": {
+      "id": "co-30",
+      "name": "Baiterek Studio"
+    },
+    "title": "Data Analyst",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-12T11:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-331",
+    "company": {
+      "id": "co-31",
+      "name": "Arka Retail"
+    },
+    "title": "Business Analyst",
+    "city": "Almaty",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-07T15:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-332",
+    "company": {
+      "id": "co-32",
+      "name": "Alatau Retail"
+    },
+    "title": "QA Engineer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-18T13:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-333",
+    "company": {
+      "id": "co-33",
+      "name": "Samal Retail"
+    },
+    "title": "DevOps Engineer",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-21T13:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 2
+  },
+  {
+    "_id": "va-334",
+    "company": {
+      "id": "co-34",
+      "name": "Orda Retail"
+    },
+    "title": "Backend Developer",
+    "city": "Karaganda",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-13T12:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-335",
+    "company": {
+      "id": "co-35",
+      "name": "Tumar Retail"
+    },
+    "title": "Data Analyst",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-04T12:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-336",
+    "company": {
+      "id": "co-36",
+      "name": "Zhetisu Retail"
+    },
+    "title": "Python Developer",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-29T16:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 2
+  },
+  {
+    "_id": "va-337",
+    "company": {
+      "id": "co-37",
+      "name": "Altai Retail"
+    },
+    "title": "DevOps Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-27T15:00:00Z"
+    },
+    "salaryKZT": 750000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 7
+  },
+  {
+    "_id": "va-338",
+    "company": {
+      "id": "co-38",
+      "name": "Aspan Retail"
+    },
+    "title": "Data Analyst",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-29T15:00:00Z"
+    },
+    "salaryKZT": 550000,
+    "description": "Build sales reports and check incoming data.",
+    "skills": [
+      "SQL",
+      "Power BI"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-339",
+    "company": {
+      "id": "co-39",
+      "name": "Tarlan Retail"
+    },
+    "title": "DevOps Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-21T08:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-340",
+    "company": {
+      "id": "co-40",
+      "name": "Baiterek Retail"
+    },
+    "title": "Business Analyst",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-31T13:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 8
+  },
+  {
+    "_id": "va-341",
+    "company": {
+      "id": "co-41",
+      "name": "Arka Finance"
+    },
+    "title": "Frontend Developer",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-13T12:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-342",
+    "company": {
+      "id": "co-42",
+      "name": "Saryarka Labs"
+    },
+    "title": "Design Intern",
+    "city": "Astana",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-27T08:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-343",
+    "company": {
+      "id": "co-43",
+      "name": "Samal Finance"
+    },
+    "title": "DevOps Engineer",
+    "city": "Astana",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-21T09:00:00Z"
+    },
+    "salaryKZT": 700000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-344",
+    "company": {
+      "id": "co-44",
+      "name": "Orda Finance"
+    },
+    "title": "Backend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-03T15:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Build services for customer accounts.",
+    "skills": [
+      "Go",
+      "SQL"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-345",
+    "company": {
+      "id": "co-45",
+      "name": "Tumar Finance"
+    },
+    "title": "QA Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-30T14:00:00Z"
+    },
+    "salaryKZT": 450000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 2
+  },
+  {
+    "_id": "va-346",
+    "company": {
+      "id": "co-46",
+      "name": "Zhetisu Finance"
+    },
+    "title": "Frontend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-28T10:00:00Z"
+    },
+    "salaryKZT": 400000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-347",
+    "company": {
+      "id": "co-47",
+      "name": "Altai Finance"
+    },
+    "title": "Business Analyst",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-03-31T10:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-348",
+    "company": {
+      "id": "co-48",
+      "name": "Aspan Finance"
+    },
+    "title": "Frontend Developer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-14T10:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-349",
+    "company": {
+      "id": "co-49",
+      "name": "Tarlan Finance"
+    },
+    "title": "Design Intern",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-04-28T15:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Prepare prototypes and test page layouts.",
+    "skills": [
+      "Figma"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-350",
+    "company": {
+      "id": "co-50",
+      "name": "Baiterek Finance"
+    },
+    "title": "Business Analyst",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-08T15:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-351",
+    "company": {
+      "id": "co-51",
+      "name": "Arka Software"
+    },
+    "title": "Business Analyst",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-11T09:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 5
+  },
+  {
+    "_id": "va-352",
+    "company": {
+      "id": "co-52",
+      "name": "Alatau Software"
+    },
+    "title": "Frontend Developer",
+    "city": "Almaty",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-11T08:00:00Z"
+    },
+    "salaryKZT": 600000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-353",
+    "company": {
+      "id": "co-53",
+      "name": "Samal Software"
+    },
+    "title": "Business Analyst",
+    "city": "Shymkent",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-05-17T14:00:00Z"
+    },
+    "salaryKZT": 350000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 4
+  },
+  {
+    "_id": "va-354",
+    "company": {
+      "id": "co-54",
+      "name": "Orda Software"
+    },
+    "title": "Python Developer",
+    "city": "Aktobe",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-09-01T15:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Develop APIs and maintain import scripts.",
+    "skills": [
+      "Python",
+      "Git"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-355",
+    "company": {
+      "id": "co-55",
+      "name": "Tumar Software"
+    },
+    "title": "QA Engineer",
+    "city": "Astana",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-07-02T16:00:00Z"
+    },
+    "salaryKZT": 250000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-356",
+    "company": {
+      "id": "co-56",
+      "name": "Zhetisu Software"
+    },
+    "title": "Business Analyst",
+    "city": "Shymkent",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-11-11T12:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Track costs and document business rules.",
+    "skills": [
+      "Excel",
+      "SQL"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-357",
+    "company": {
+      "id": "co-57",
+      "name": "Altai Software"
+    },
+    "title": "Frontend Developer",
+    "city": "Astana",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-04T16:00:00Z"
+    },
+    "salaryKZT": 300000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 3
+  },
+  {
+    "_id": "va-358",
+    "company": {
+      "id": "co-58",
+      "name": "Aspan Software"
+    },
+    "title": "Frontend Developer",
+    "city": "Karaganda",
+    "status": "closed",
+    "postedAt": {
+      "$date": "2026-06-15T12:00:00Z"
+    },
+    "salaryKZT": 500000,
+    "description": "Build accessible web forms.",
+    "skills": [
+      "JavaScript",
+      "CSS"
+    ],
+    "applicationCount": 6
+  },
+  {
+    "_id": "va-359",
+    "company": {
+      "id": "co-59",
+      "name": "Tarlan Software"
+    },
+    "title": "QA Engineer",
+    "city": "Almaty",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-23T11:00:00Z"
+    },
+    "salaryKZT": 800000,
+    "description": "Test releases and reproduce API defects.",
+    "skills": [
+      "Postman",
+      "SQL"
+    ],
+    "applicationCount": 9
+  },
+  {
+    "_id": "va-360",
+    "company": {
+      "id": "co-60",
+      "name": "Baiterek Software"
+    },
+    "title": "DevOps Engineer",
+    "city": "Almaty",
+    "status": "open",
+    "postedAt": {
+      "$date": "2026-10-04T12:00:00Z"
+    },
+    "salaryKZT": 650000,
+    "description": "Deploy services and monitor uptime.",
+    "skills": [
+      "Linux",
+      "Docker"
+    ],
+    "applicationCount": 8
+  }
+]
